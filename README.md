@@ -1,8 +1,6 @@
-<div align="center">
-  <img src="https://lh3.googleusercontent.com/d/1QE3HWhllZB0hhE8cW9i0UsQsIqTMe9zL" alt="Made with Vibe Coding" width="50%" height="" />
-</div>
-
 # nodewolf
+
+![Vibe-Coded](https://img.shields.io/badge/Pure-vibe%20coded-FFD60A?style=for-the-badge&labelColor=222)
 
 Rust TUI that walks a drive, finds every `node_modules` folder, and lets you delete the ones you don't need. Built for cleaning up orphaned `node_modules` left behind after projects were moved/deleted.
 
